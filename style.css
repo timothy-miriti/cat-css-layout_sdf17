@@ -1,0 +1,80 @@
+/* Global Reset and Base Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+header {
+    text-align: center;
+    padding: 2em 1em;
+    background-color: #fff;
+    border-bottom: 1px solid #eee;
+}
+
+/* 1. Style the Cat Breed Container */
+.cat-breed-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding: 2em;
+}
+
+/* 2. Style the Cat Breed Cards */
+.cat-breed-card {
+    flex: 1 1 300px;
+    margin: 1em;
+    padding: 1em;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    background-color: #fff;
+    transition: transform 0.3s;
+}
+
+/* 3. Style images within each card */
+.cat-breed-card img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* 4. Style headings within each card */
+.cat-breed-card h2 {
+    margin: 0.5em 0;
+}
+
+/* 5. Style paragraphs within each card */
+.cat-breed-card p {
+    margin: 0.5em 0 1em;
+    line-height: 1.5;
+}
+
+/* 6. Add Hover Effect for Cat Breed Cards */
+.cat-breed-card:hover {
+    transform: scale(1.05);
+}
+
+/* 7. Make the Layout Responsive */
+@media screen and (max-width: 768px) {
+    .cat-breed-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .cat-breed-card {
+        flex: 1 1 100%;
+        max-width: 100%;
+        /* Adjusting margin for mobile to prevent overflow */
+        margin: 1em 0;
+    }
+}
+
+footer {
+    text-align: center;
+    padding: 2em;
+    font-size: 0.9em;
+    color: #777;
+}
